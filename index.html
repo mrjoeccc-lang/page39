@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>남자가 못 잊는 치명적 매력 분석 (V9.1)</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body { font-family: 'Helvetica Neue', Arial, sans-serif; background-color: #1a1a1a; color: #fff; margin: 0; padding: 0; line-height: 1.6; }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; text-align: center; }
+        h1 { font-size: 24px; color: #ff0055; text-shadow: 2px 2px 0 #000; margin-bottom: 30px; }
+        .question-box { background: #333; padding: 20px; border-radius: 10px; margin-bottom: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); }
+        .btn { display: block; width: 100%; padding: 15px; margin: 10px 0; background: #444; color: #fff; border: none; border-radius: 5px; cursor: pointer; transition: 0.2s; font-size: 16px; font-weight: bold; }
+        .btn:hover { background: #ff0055; color: #000; }
+        #result-area { display: none; text-align: left; }
+        .chart-container { position: relative; height: 300px; width: 100%; margin: 20px 0; }
+        .reveal-box { background: #222; border: 2px solid #ff0055; padding: 20px; margin-top: 30px; border-radius: 10px; position: relative; }
+        .blur-content { filter: blur(12px); user-select: none; transition: filter 0.5s; background: #2a2a2a; padding: 15px; border-radius: 5px; color: #ccc;}
+        .unlock-btn { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: #ff0055; color: #fff; border: none; padding: 15px 30px; border-radius: 50px; font-size: 18px; font-weight: bold; cursor: pointer; z-index: 10; box-shadow: 0 0 20px rgba(255, 0, 85, 0.6); animation: pulse 1.5s infinite; }
+        @keyframes pulse { 0% { transform: translate(-50%, -50%) scale(1); } 50% { transform: translate(-50%, -50%) scale(1.05); } 100% { transform: translate(-50%, -50%) scale(1); } }
+        .ad-banner { margin: 20px 0; text-align: center; }
+        .footer { margin-top: 50px; font-size: 12px; color: #666; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <div style="text-align:center; margin: 20px 0;">
+        <script src="https://ads-partners.coupang.com/g.js"></script>
+        <script> new PartnersCoupang.G({"id":934700,"trackingCode":"AF6743075","subId":null,"template":"carousel","width":"680","height":"140"}); </script>
+    </div>
+
+    <div class="container">
+        <div id="quiz-area">
+            <h1>🩸 남자가 죽어도 못 잊는<br>당신의 '치명도' 테스트</h1>
+            <p style="color:#aaa; margin-bottom:20px;">10문항으로 알아보는 당신의 연애 페르소나</p>
+            <div id="question-container" class="question-box">
+                </div>
+        </div>
+
+        <div id="result-area">
+            <h1 style="text-align:center; color:#ff0055;">당신의 분석 결과</h1>
+            <div class="chart-container">
+                <canvas id="radarChart"></canvas>
+            </div>
+            
+            <div id="analysis-text" style="background:#333; padding:20px; border-radius:10px; margin-bottom:20px;">
+                </div>
+
+            <div class="reveal-box">
+                <h2 style="color:#fff; text-align:center; margin-bottom:20px;">🔥 영상에서 숨긴 마지막 3번째 특징</h2>
+                <div style="background:#000; color:#ff0055; padding:15px; text-align:center; font-weight:bold; font-size:18px; border:1px dashed #ff0055; margin-bottom:20px;">
+                    "가장 아름다울 때, 미련 없이 떠난 여자"
+                </div>
+                <p>
+                    남자는 '완결되지 않은 이야기'에 집착합니다. 진흙탕 싸움을 하며 끝난 관계는 지워버리지만, 
+                    자존감을 지키며 그가 당신을 가장 사랑하거나 필요로 할 때, 단호하게 뒤돌아선 여자는 
+                    영원히 '가질 수 없었던 최고의 트로피'로 기억됩니다. 이것이 바로 '자이가르닉 효과(Zeigarnik Effect)'의 연애 버전입니다.
+                </p>
+
+                <h3 style="margin-top:30px; border-bottom:1px solid #555; padding-bottom:10px;">🔒 [Secret Solution] 그를 평생 후회하게 만드는 구체적 행동 지침</h3>
+                
+                <div style="position:relative; margin-top:15px;">
+                    <button class="unlock-btn" onclick="unlockSolution()">🔒 지금 잠금 해제하고 확인하기</button>
+                    <div id="secret-solution" class="blur-content">
+                        <h4>1. '엔딩 멘트'의 기술</h4>
+                        <p>헤어질 때 구질구질한 이유를 대지 마십시오. "난 너를 사랑하지만, 내 자신이 더 소중해."라는 뉘앙스의 짧고 강렬한 한 문장만 남기세요. 이것은 그의 뇌리에 영구적인 죄책감과 아쉬움을 심습니다.</p>
+                        <h4>2. 이별 후 '3개월 침묵' 법칙</h4>
+                        <p>그의 SNS를 염탐하거나 차단했다 풀었다 하지 마십시오. 완벽한 무반응은 그에게 공포심을 줍니다. '나를 잊었나?'라는 불안감이 집착을 만듭니다.</p>
+                        <h4>3. 가장 예쁜 모습 박제하기</h4>
+                        <p>재회 의사가 없다면, 가장 화려하고 잘 사는 모습을 프로필에 딱 한 장만 올리고 업데이트를 멈추세요. 멈춰버린 당신의 가장 예쁜 시간이 그를 괴롭힐 것입니다.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div style="position: fixed; left: 10px; top: 50%; transform: translateY(-50%); z-index: 999;">
+        <iframe src="https://coupa.ng/cliIwh" width="120" height="240" frameborder="0" scrolling="no" referrerpolicy="unsafe-url" browsingtopics></iframe>
+    </div>
+    <div style="position: fixed; right: 10px; top: 50%; transform: translateY(-50%); z-index: 999;">
+        <iframe src="https://link.coupang.com/a/cliIwh"width="120" height="240" frameborder="0" scrolling="no" referrerpolicy="unsafe-url" browsingtopics></iframe>
+    </div>
+
+    <div class="footer">
+        <p>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </div>
+
+    <script>
+        const questions = [
+            { q: "연인이 힘들어할 때 당신의 행동은?", a: ["묵묵히 곁을 지킨다", "현실적인 조언을 한다", "같이 힘들어한다", "신경 쓰지 않는다"] },
+            { q: "나의 자존감 상태는?", a: ["매우 높다", "상황에 따라 다르다", "남에게 의지한다", "낮은 편이다"] },
+            { q: "이별을 고할 때 당신의 태도는?", a: ["단호하고 깔끔하게", "울며 매달린다", "화내고 욕한다", "잠수 탄다"] },
+            { q: "평소 자기계발에 투자하는 시간은?", a: ["매일 한다", "가끔 한다", "거의 안 한다", "생각만 한다"] },
+            { q: "연인의 연락이 늦을 때?", a: ["내 할 일 하며 기다린다", "계속 카톡 보낸다", "화가 나서 전화한다", "똑같이 늦게 답한다"] },
+            { q: "데이트 비용 문제는?", a: ["현명하게 분담한다", "남자가 내야 한다", "내가 더 낸다", "눈치 본다"] },
+            { q: "연인이 다른 이성을 볼 때?", a: ["질투하지만 티 안 낸다", "쿨하게 넘긴다", "집요하게 캐묻는다", "맞바람 피운다"] },
+            { q: "나의 매력 포인트는?", a: ["반전 매력", "외모", "성격", "모르겠다"] },
+            { q: "재회를 원할 때?", a: ["절대 먼저 연락 안 함", "술 먹고 연락", "친구 통해 연락", "SNS 저격글"] },
+            { q: "이 테스트를 하는 이유는?", a: ["더 나은 사람이 되려고", "심심해서", "전 남친 생각나서", "그냥"] }
+        ];
+
+        let currentQ = 0;
+        let scores = [0, 0, 0, 0, 0]; // Independence, Charisma, Empathy, Mystery, Resilience
+
+        function renderQuestion() {
+            const container = document.getElementById('question-container');
+            if (currentQ >= questions.length) {
+                showResult();
+                return;
+            }
+            const q = questions[currentQ];
+            let html = `<h3>Q${currentQ+1}. ${q.q}</h3>`;
+            q.a.forEach((opt, idx) => {
+                html += `<button class="btn" onclick="nextQuestion(${idx})">${opt}</button>`;
+            });
+            container.innerHTML = html;
+        }
+
+        function nextQuestion(idx) {
+            // Simple scoring logic simulation
+            scores[currentQ % 5] += (4 - idx) * 20; 
+            currentQ++;
+            renderQuestion();
+        }
+
+        function showResult() {
+            document.getElementById('quiz-area').style.display = 'none';
+            document.getElementById('result-area').style.display = 'block';
+            
+            const ctx = document.getElementById('radarChart').getContext('2d');
+            new Chart(ctx, {
+                type: 'radar',
+                data: {
+                    labels: ['독립성', '카리스마', '공감능력', '신비주의', '회복탄력성'],
+                    datasets: [{
+                        label: '나의 치명도 분석',
+                        data: scores.map(s => Math.min(s, 100)),
+                        backgroundColor: 'rgba(255, 0, 85, 0.2)',
+                        borderColor: '#ff0055',
+                        borderWidth: 2,
+                        pointBackgroundColor: '#fff'
+                    }]
+                },
+                options: {
+                    scales: { r: { suggesteMin: 0, suggestedMax: 100, grid: { color: '#555' }, pointLabels: { color: '#fff' } } },
+                    plugins: { legend: { labels: { color: '#fff' } } }
+                }
+            });
+
+            const totalScore = scores.reduce((a,b)=>a+b, 0);
+            let resultText = "";
+            if(totalScore > 350) {
+                resultText = "<h3>👑 팜므파탈 (Top 1%)</h3><p>당신은 남자가 평생 잊지 못할 치명적인 매력을 가졌습니다. 자존감이 높고 독립적이며, 남자를 다룰 줄 아는 고수입니다.</p>";
+            } else {
+                resultText = "<h3>🌱 성장형 매력녀</h3><p>조금만 더 '나'에게 집중하세요. 착한 여자보다 '나쁜데 매력적인 여자'가 기억에 남습니다. 아래 솔루션을 확인하세요.</p>";
+            }
+            document.getElementById('analysis-text').innerHTML = resultText;
+        }
+
+        function unlockSolution() {
+            window.open('https://link.coupang.com/a/dvbdRZ', '_blank');
+            setTimeout(() => {
+                document.getElementById('secret-solution').style.filter = 'none';
+                document.querySelector('.unlock-btn').style.display = 'none';
+            }, 500);
+        }
+
+        renderQuestion();
+    </script>
+</body>
+</html>
